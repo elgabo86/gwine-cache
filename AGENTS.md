@@ -54,7 +54,8 @@ Pipeline (chaque étape fail-fast) :
 
 ### Format `manifest.json`
 
-Clés : `runner`, `dxvk`, `dxvk_async`, `vkd3d`, `nvapi`, `mono`, `gecko64`, `gecko32`
+Clés : `runner`, `dxvk`, `dxvk_async`, `vkd3d`, `nvapi`, `d7vk`, `linuwux`, `mono`,
+`gecko64`, `gecko32`
 (noms sans extension, ex. `gwine-11.0.438320.20260922`) + `wincomponents` : tableau des chemins
 relatifs `wincomponents/<composant>/<fichier>` (triés).
 
