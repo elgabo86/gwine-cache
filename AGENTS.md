@@ -3,7 +3,8 @@
 ## Rôle du repo
 
 Publie le **pack cache gwine pré-construit** : une release permanente `latest` contenant le cache
-`~/.cache/gwine` complet (runner gwine, DXVK, DXVK-GPLAsync, VKD3D-Proton, DXVK-NVAPI, D7VK, Wine
+`~/.cache/gwine` complet (runner gwine, DXVK, DXVK-GPLAsync, VKD3D-Proton, DXVK-NVAPI, D7VK, runtime
+de profil CPU LinUwUx, runtime Artifact Artitux, Wine
 Mono/Gecko, wincomponents) prêt à déployer offline. Consommateurs : `download_cache_bundle()`
 (gablue, `src/gwine-launcher/lib/cache/offline.sh`) et le build ISO de gablue
 (`installer/build.sh` télécharge les assets directement dans `/extra`).
@@ -54,7 +55,7 @@ Pipeline (chaque étape fail-fast) :
 
 ### Format `manifest.json`
 
-Clés : `runner`, `dxvk`, `dxvk_async`, `vkd3d`, `nvapi`, `d7vk`, `linuwux`, `mono`,
+Clés : `runner`, `dxvk`, `dxvk_async`, `vkd3d`, `nvapi`, `d7vk`, `linuwux`, `artitux`, `mono`,
 `gecko64`, `gecko32`
 (noms sans extension, ex. `gwine-11.0.438320.20260922`) + `wincomponents` : tableau des chemins
 relatifs `wincomponents/<composant>/<fichier>` (triés).
